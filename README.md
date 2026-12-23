@@ -1,9 +1,11 @@
 # Code and data for "Melting Within Ice-Shelf Cavities Shapes Ocean Circulation Along West Antarctica"
 
 Authors: Zachary Kaufman, Rebecca Beadling, Matthew Mazloff, Ruth Moorman, Kirstin Petzer
+
 Code by Zachary Kaufman
 
 Manuscript Submitted to *Journal of Geophysical Research: Oceans*
+
 Version Date: December 22, 2026
 
 This repository contains Python notebooks that reproduce the five main figures of the manuscript, and the processed model output they need. The figures compare two simulations of the 1/6° Biogeochemical Southern Ocean State Estimate (B-GOSE, iteration 42) for 2013–2025:
